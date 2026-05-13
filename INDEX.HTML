@@ -1,0 +1,291 @@
+<!-- ========================= -->
+<!--        index.html        -->
+<!-- ========================= -->
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+  <title>CHOCO PAS-WEB</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script defer src="script.js"></script>
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="logo">
+      🍫 CHOCO PAS-WEB
+    </div>
+
+    <nav>
+
+      <a href="#productos">Productos</a>
+
+      <a href="#pedido">Realizar Pedido</a>
+
+      <a href="#nosotros">Nosotros</a>
+
+    </nav>
+
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-text">
+
+      <h1>Los Mejores Postres Artesanales 🍰</h1>
+
+      <p>
+        Descubre nuestros deliciosos pasteles,
+        cupcakes y chocolates hechos con amor.
+      </p>
+
+      <a href="#productos" class="btn">
+        Ver Catálogo
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- PRODUCTOS -->
+
+  <section id="productos" class="productos">
+
+    <h2>Nuestros Productos</h2>
+
+    <div class="contenedor-productos">
+
+      <!-- PRODUCTO 1 -->
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>Pastel de Chocolate</h3>
+
+        <p class="precio">Bs. 80</p>
+
+       
+
+      </div>
+
+      <!-- PRODUCTO 2 -->
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>Cupcakes</h3>
+
+        <p class="precio">Bs. 35</p>
+
+        
+
+      </div>
+
+      <!-- PRODUCTO 3 -->
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>Torta de Fresa</h3>
+
+        <p class="precio">Bs. 95</p>
+
+       
+      </div>
+
+      <!-- PRODUCTO 4 -->
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>Donas Glaseadas</h3>
+
+        <p class="precio">Bs. 5</p>
+        
+
+        
+
+      </div>
+      <!-- PRODUCTO 5 -->
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>pay de limon </h3>
+
+        <p class="precio">Bs. 80</p>
+
+       
+
+      </div>
+
+      <!-- PRODUCTO 6 -->
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>conos</h3>
+
+        <p class="precio">Bs. 6</p>
+
+        
+
+      </div>
+
+      <!-- PRODUCTO 3 -->
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>berlin </h3>
+
+        <p class="precio">Bs. 6</p>
+
+       
+      </div>
+
+      <!-- PRODUCTO 4 -->
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>pencos</h3>
+
+        <p class="precio">Bs. 6</p>
+
+
+    </div>
+
+  </section>
+
+  <!-- PEDIDO -->
+
+  <section id="pedido" class="pedido">
+
+    <h2>🧁 Realizar Pedido</h2>
+
+    <div class="formulario">
+
+      <input type="text"
+        id="nombre"
+        placeholder="Nombre Completo">
+
+      <input type="email"
+        id="correo"
+        placeholder="Correo Electrónico">
+
+      <!-- SELECCIONAR POSTRE -->
+
+      <select id="postre">
+
+        <option value="">
+          Selecciona un Postre
+        </option>
+
+        <option value="Pastel de helada">
+          Pastel de Chocolate - Bs. 80
+        </option>
+
+        <option value="Cupcakes">
+          Cupcakes - Bs. 4
+        </option>
+
+        <option value="Torta de Fresa">
+          Torta de Fresa - Bs. 95
+        </option>
+
+        <option value="Donas Glaseadas">
+          Donas Glaseadas - Bs. 6
+        </option>
+
+        <option value="">
+    
+    
+  
+          <option value="Pastel de Chocolate ">
+            pencos- Bs. 6
+          </option>
+  
+          <option value="Must de oreo">
+            berlin - Bs. 6
+          </option>
+  
+          <option value="Tchoco flan">
+            Torta de Fresa - Bs. 25
+          </option>
+  
+          <option value="3 leches ">
+            conos - Bs. 6
+          </option>
+  
+
+      </select>
+
+      <!-- CANTIDAD -->
+
+      <input type="number"
+        id="cantidad"
+        placeholder="Cantidad"
+        min="1">
+
+      <button onclick="enviarPedido()">
+
+        Realizar Pedido
+
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- NOSOTROS -->
+
+  <section id="nosotros" class="nosotros">
+
+    <h2>Sobre Nosotros</h2>
+
+    <p>
+      En CHOCO PAS-WEB elaboramos postres artesanales
+      con ingredientes de calidad y mucho amor 💖
+    </p>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    © 2026 CHOCO PAS-WEB
+
+
+  </footer>
+  <a href="https://wa.me/59167771734" class="whatsapp" target="_blank">
+    💬
+
+</body>
+
+</html>
